@@ -1,0 +1,232 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f5f6f8;
+}
+
+.topbar{
+background:#2f73c9;
+color:white;
+display:flex;
+align-items:center;
+padding:15px;
+gap:20px;
+}
+
+.logo{
+font-weight:bold;
+}
+
+.search{
+flex:1;
+padding:8px;
+border-radius:20px;
+border:none;
+}
+
+.container{
+padding:30px;
+text-align:center;
+}
+
+h2 span{
+color:#2f73c9;
+}
+
+/* SLIDER */
+
+.slider{
+position:relative;
+width:100%;
+max-width:700px;
+height:230px;
+margin:20px auto;
+overflow:hidden;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.slides{
+width:100%;
+height:100%;
+}
+
+.slide{
+display:none;
+width:100%;
+height:100%;
+}
+
+.slide.active{
+display:block;
+}
+
+.slide-img{
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+}
+
+/* setas */
+
+.arrow{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:rgba(47,115,201,0.9);
+color:white;
+border:none;
+width:35px;
+height:35px;
+cursor:pointer;
+border-radius:50%;
+z-index:10;
+}
+
+.left{
+left:10px;
+}
+
+.right{
+right:10px;
+}
+
+/* bolinhas */
+
+.dots{
+position:absolute;
+bottom:10px;
+width:100%;
+display:flex;
+justify-content:center;
+gap:8px;
+}
+
+.dot{
+width:10px;
+height:10px;
+background:#9ec3ff;
+border-radius:50%;
+cursor:pointer;
+}
+
+.dot.active{
+background:#2f73c9;
+}
+
+/* botão principal */
+
+.main-btn{
+margin:20px;
+padding:15px 30px;
+background:#2f73c9;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* CARDS PERFIL / DOCUMENTOS */
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+margin:30px 0;
+}
+
+.card{
+background:#2f73c9;
+color:white;
+padding:20px;
+border-radius:12px;
+width:200px;
+box-shadow:0 6px 15px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 12px 25px rgba(0,0,0,0.2);
+}
+
+
+/* ========================= */
+/* CARDS DE INFORMAÇÕES */
+/* ========================= */
+
+.lists{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.list{
+background:white;
+color:#333;
+padding:25px;
+border-radius:16px;
+width:260px;
+text-align:left;
+transition:0.4s;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+position:relative;
+
+/* efeito igual exemplo */
+opacity:0.7;
+filter:blur(1px);
+}
+
+/* hover igual ao modelo */
+.list:hover{
+transform:translateY(-10px);
+opacity:1;
+filter:blur(0);
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* titulo */
+
+.list h4{
+margin-bottom:15px;
+font-size:18px;
+color:#2f73c9;
+}
+
+/* lista */
+
+.list ul{
+list-style:none;
+padding:0;
+}
+
+.list li{
+padding:8px 0;
+border-bottom:1px solid #eee;
+transition:0.3s;
+cursor:pointer;
+}
+
+/* hover item */
+
+.list li:hover{
+padding-left:8px;
+color:#2f73c9;
+}
+
+/* efeito expandir */
+
+.list ul{
+max-height:120px;
+overflow:hidden;
+transition:0.4s ease;
+}
+
+.list:hover ul{
+max-height:400px;
+}

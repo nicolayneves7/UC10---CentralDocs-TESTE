@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CentralDocs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+<div class="logo">CentralDocs</div>
+
+<input type="text" placeholder="O que você está procurando?" class="search">
+
+<div class="icons">
+🔍 👤
+</div>
+</header>
+
+<main class="container">
+
+<h2>Seja bem vindo ao <span>CentralDocs</span></h2>
+
+<!-- SLIDER -->
+<div class="slider">
+
+<button class="arrow left" onclick="prevSlide()">❮</button>
+
+<div class="slides">
+
+<div class="slide active">
+<img src="imagens/bemvindo.png" class="slide-img">
+</div>
+
+<div class="slide">
+<img src="imagens/seguranca.png" class="slide-img">
+</div>
+
+<div class="slide">
+<img src="imagens/acessibilidade.png" class="slide-img">
+</div>
+
+</div>
+
+<button class="arrow right" onclick="nextSlide()">❯</button>
+
+<!-- bolinhas -->
+<div class="dots">
+<span class="dot active" onclick="goToSlide(0)"></span>
+<span class="dot" onclick="goToSlide(1)"></span>
+<span class="dot" onclick="goToSlide(2)"></span>
+</div>
+
+</div>
+
+<a href="../Formulario/formularios.html" class="main-btn">
+Comece aqui a preencher seu formulário
+</a>
+
+<div class="cards">
+
+<div class="card">
+👤 Perfil
+</div>
+
+<div class="card">
+📁 Documentos
+</div>
+
+</div>
+
+<div class="lists">
+
+<div class="list">
+<h4>Mais acessados</h4>
+<ul>
+<li>Curriculum</li>
+<li>CNH</li>
+<li>RG Digital</li>
+<li>E-Titulo</li>
+<li>Consultar CPF</li>
+</ul>
+</div>
+
+<div class="list">
+<h4>Destaque</h4>
+<ul>
+<li>Passaporte</li>
+<li>CNH</li>
+<li>RG Digital</li>
+<li>E-Titulo</li>
+<li>Comprovante de Residência</li>
+</ul>
+</div>
+
+</div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
